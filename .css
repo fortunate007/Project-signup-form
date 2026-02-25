@@ -1,0 +1,153 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  flex: 1;
+  background-image: url('images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Logo Overlay */
+
+.logo {
+  background-color: rgba(0, 0, 0, 0.5);
+  margin-top: 150px;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 80px;
+}
+
+.logo h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 3rem;
+  margin: 0;
+}
+
+/* Credit */
+
+.credit {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+}
+
+/* Main Section */
+
+.main {
+  flex: 1.5;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro {
+  padding: 40px;
+  font-size: 1.1rem;
+}
+
+/* Form */
+
+form {
+  background-color: white;
+  padding-bottom: 40px;
+}
+
+.form-container {
+  padding: 20px 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+label {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+input {
+  border: 1px solid #E5E7EB;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* Focus State */
+
+input:focus {
+  outline: none;
+  border: 1px solid blue;
+  box-shadow: 0 0 5px rgba(0, 0, 255, 0.3);
+}
+
+/* Invalid Password */
+
+input[type="password"]:invalid {
+  border: 1px solid red;
+}
+
+/* Button */
+
+button {
+  margin: 30px 40px;
+  padding: 12px 24px;
+  background-color: #596D48;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Login Text */
+
+.login {
+  margin-left: 40px;
+}
+
+.login a {
+  color: #596D48;
+  text-decoration: none;
+  font-weight: bold;
+}
